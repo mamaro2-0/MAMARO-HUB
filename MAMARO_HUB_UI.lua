@@ -14,8 +14,8 @@ local Window = Library:MakeWindow({
 local Tab1 = Window:MakeTab({ "Farming" })
 Tab1:AddSection({ "Select Melee,Sword,Gun,Fruit" })
 Tab1:AddDropdown({
-  Name = "Chọn Công Cụ",
-  Description = "Chọn công cụ bạn muốn sử dụng",
+  Name = "Select Tool",
+  Description = "Choose the tool you want to use",
   Options = {"Melee", "Sword", "Gun", "Blox Fruit"},
   Default = "Melee",
   Callback = function(Value) end,
@@ -35,28 +35,28 @@ Tab1:AddToggle({
 })
 Tab1:AddToggle({
   Name = "Auto Kill Near | Mob Aura",
-  Description = "Đánh Quái Gần",
+  Description = "Attack nearby mobs",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddSection({ "Boss" })
 Tab1:AddDropdown({
   Name = "Auto Select Boss",
-  Description = "Chọn Boss Cần Farm",
+  Description = "Select the boss to farm",
   Options = {},
   Default = nil,
   Callback = function(Value) end,
 })
 Tab1:AddToggle({
   Name = "Auto Farm Boss",
-  Description = "Farm Boss Đã Chọn",
+  Description = "Farm the selected boss",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddSection({ "AutoRaidPirate" })
 Tab1:AddToggle({
   Name = "Farm Pirate",
-  Description = "Đánh Hải Tặc Trên Pháo Đài Biển",
+  Description = "Attack pirates on the Sea Fortress",
   Default = false,
   Callback = function(Value) end,
 })
@@ -64,33 +64,33 @@ Tab1:AddSection({ "TyrantoftheSkies" })
 Tab1:AddParagraph({ Title = "Check Eyes Status", Content = "Loading..." })
 Tab1:AddToggle({
   Name = "Auto Farm Tyrant",
-  Description = "Farm Quái Và Đánh Boss Chim",
+  Description = "Farm mobs and fight the Bird boss",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddToggle({
   Name = "Summon Tyrant Of The Skies",
-  Description = "Tự Động Phá Bình Để Triệu Hồi Boss",
+  Description = "Automatically break jars to summon the boss",
   Default = false,
   Callback = function(Value) end,
 })
-Tab1:AddSection({ "Xương" })
+Tab1:AddSection({ "Bones" })
 Tab1:AddParagraph({ Title = "Check Bone", Content = "Loading..." })
 Tab1:AddToggle({
   Name = "Fram Bone",
-  Description = "Fram Sương",
+  Description = "Farm Bones",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddToggle({
   Name = "Seperator Hallow Scythe",
-  Description = "Triệu hồi và tiêu diệt Soul Reaper",
+  Description = "Summon and defeat Soul Reaper",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddToggle({
   Name = "Trade Bone",
-  Description = "Tự động đổi xương lấy phần thưởng",
+  Description = "Automatically trade bones for rewards",
   Default = false,
   Callback = function(Value) end,
 })
@@ -108,83 +108,83 @@ Tab1:AddSection({ "Katakuri" })
 Tab1:AddParagraph({ Title = "Check Cake Prince", Content = "Loading..." })
 Tab1:AddToggle({
   Name = "Farm Katakuri",
-  Description = "Fram Quái Và Đánh Hoàng Tử Bột V1",
+  Description = "Farm mobs and fight Cake Prince V1",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddToggle({
   Name = "Farm Katakuri V2",
-  Description = "Fram Quái Và Đánh Hoàng Tử Bột V2",
+  Description = "Farm mobs and fight Cake Prince V2",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddSection({ "Auto Farm Chest And Berry" })
 Tab1:AddToggle({
   Name = "Auto Collect Berry",
-  Description = "Tự động Nhặt Berry",
+  Description = "Automatically collect Berries",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddToggle({
   Name = "Auto Farm Chest [ Tween ]",
-  Description = "Tự động Nhặt rương bằng tween",
+  Description = "Automatically collect chests using tween",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddSection({ "Boss Fram" })
 Tab1:AddButton({
-  Name = "Cập Nhật Boss",
-  Description = "Làm mới danh sách boss",
+  Name = "Update Bosses",
+  Description = "Refresh the boss list",
   Callback = function() end,
 })
 Tab1:AddParagraph({ Title = "Boss Spawn Status", Content = "Initializing..." })
 Tab1:AddDropdown({
   Name = "Auto Select Boss",
-  Description = "Chọn Boss Cần Farm",
+  Description = "Select the boss to farm",
   Options = {},
   Default = nil,
   Callback = function(Value) end,
 })
 Tab1:AddToggle({
   Name = "Farm Boss",
-  Description = "Farm Boss Đã Chọn",
+  Description = "Farm the selected boss",
   Default = false,
   Callback = function(Value) end,
 })
 Tab1:AddSection({ "Material" })
 Tab1:AddDropdown({
   Name = "Select Material",
-  Description = "Chọn vật phẩm cần farm",
+  Description = "Select the item to farm",
   Options = {},
   Default = nil,
   Callback = function(Value) end,
 })
 Tab1:AddToggle({
   Name = "Start Farm",
-  Description = "Tự động farm material đã chọn",
+  Description = "Automatically farm the selected material",
   Default = false,
   Callback = function(Value) end,
 })
 
 -- ===== TAB: Auto Fishing =====
 local Tab2 = Window:MakeTab({ "Auto Fishing" })
-Tab2:AddSection({ "Auto Fishing |  Tự Động Câu Cá" })
+Tab2:AddSection({ "Auto Fishing" })
 Tab2:AddToggle({
   Name = "Auto Fishing",
-  Description = "Tự Động Câu Cá Xoá Hiệu Ứng Khi Câu",
+  Description = "Auto fish and remove effects while fishing",
   Default = false,
   Callback = function(Value) end,
 })
 Tab2:AddDropdown({
   Name = "Select Fishing Lure",
-  Description = "Tự Động Chọn Mồi Khi Câu Cá",
+  Description = "Automatically select bait when fishing",
   Options = {"Basic Bait", "Kelp Bait", "Good Bait", "Abyssal Bait", "Frozen Bait", "Epic Bait", "Carnivore Bait"},
   Default = "Basic Bait",
   Callback = function(Value) end,
 })
 Tab2:AddDropdown({
   Name = "Select Fishing Rod",
-  Description = "Tự Động Chọn Cần Câu Khi Câu Cá",
+  Description = "Automatically select rod when fishing",
   Options = {"Fishing Rod", "Gold Rod", "Shark Rod", "Shell Rod", "Treasure Rod"},
   Default = "Fishing Rod",
   Callback = function(Value) end,
@@ -195,85 +195,85 @@ local Tab3 = Window:MakeTab({ "Quest | Items" })
 Tab3:AddSection({ "Quest Sea 1" })
 Tab3:AddToggle({
   Name = "AutoSecondSea",
-  Description = "Tự động Auto Quest Sea 2",
+  Description = "Auto Quest Sea 2",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddSection({ "Boss Greybeard" })
 Tab3:AddToggle({
   Name = "Kill Greybeard",
-  Description = "Tự động Đánh Greybeard",
+  Description = "Auto fight Greybeard",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddSection({ "Quest Sword" })
 Tab3:AddToggle({
   Name = "Auto Get Saber",
-  Description = "Tự động Lấy Kiếm Saber",
+  Description = "Auto get Saber",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Pole",
-  Description = "Tự động Lấy Kiếm Pole",
+  Description = "Auto get Pole",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Saw",
-  Description = "Tự động Lấy Kiếm Saw",
+  Description = "Auto get Saw",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Wardens",
-  Description = "Tự động Lấy Kiếm Wardens",
+  Description = "Auto get Warden's Sword",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Trident",
-  Description = "Tự động Lấy Kiếm Trident",
+  Description = "Auto get Trident",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddSection({ "Quest Sea 2" })
 Tab3:AddToggle({
   Name = "Auto Quest Sea Bartilo",
-  Description = "Tự động Làm Nhiệm Vụ Sea Bartilo",
+  Description = "Auto do Sea Bartilo quest",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Quest Sea 3",
-  Description = "Tự động Làm Nhiệm Vụ Sang Sea 3",
+  Description = "Auto do quest to unlock Sea 3",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddSection({ "Factory Sea 2" })
 Tab3:AddToggle({
   Name = "Auto Factory",
-  Description = "Tự động Đánh Nhà Máy",
+  Description = "Auto attack the Factory",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddSection({ "Boss Dark Beard" })
 Tab3:AddToggle({
   Name = "Auto Kill Dark Beard",
-  Description = "Tự động Đánh Râu Đen",
+  Description = "Auto fight Blackbeard",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Kill Cursed Captain",
-  Description = "Tự động Đánh Cursed Captain",
+  Description = "Auto fight Cursed Captain",
   Default = false,
   Callback = function(Value) end,
 })
-Tab3:AddSection({ "Auto Buy Haki Màu" })
+Tab3:AddSection({ "Auto Buy Haki Color" })
 Tab3:AddToggle({
   Name = "Auto Buy Haki Colors",
-  Description = "Tự động Mua Haki",
+  Description = "Auto buy Haki",
   Default = false,
   Callback = function(Value) end,
 })
@@ -285,31 +285,31 @@ Tab3:AddToggle({
 Tab3:AddSection({ "Quest Sword" })
 Tab3:AddToggle({
   Name = "Auto Get Longsword",
-  Description = "Tự động Get Longsword",
+  Description = "Auto get Longsword",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Gravity Blade",
-  Description = "Tự động Lấy Gravity Blade",
+  Description = "Auto get Gravity Blade",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Flail",
-  Description = "Tự động Lấy Flail",
+  Description = "Auto get Flail",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Rengoku",
-  Description = "Tự động Lấy Rengoku",
+  Description = "Auto get Rengoku",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Dragon Trident",
-  Description = "Tự động Lấy Dragon Trident",
+  Description = "Auto get Dragon Trident",
   Default = false,
   Callback = function(Value) end,
 })
@@ -317,70 +317,70 @@ Tab3:AddSection({ "Quest Sea 3" })
 Tab3:AddSection({ "Boss Rip indra" })
 Tab3:AddToggle({
   Name = "Auto kill Rip Indra",
-  Description = "Tự động Đánh Rip Indra",
+  Description = "Auto fight rip_indra",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Haki Colors",
-  Description = "Tự Động Haki Colors",
+  Description = "Auto Haki Colors",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddSection({ "Quest Skull Guitar" })
 Tab3:AddToggle({
   Name = "Auto Skull Guitar",
-  Description = "Tự Động Lấy Đàn GuiTar",
+  Description = "Auto get Guitar",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Kill Elite Hunter",
-  Description = "Tự Động Đánh Elite Hunter",
+  Description = "Auto fight Elite Hunter",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddSection({ "Auto CDK" })
 Tab3:AddToggle({
   Name = "Auto Cdk [Beta]",
-  Description = "Tự Động Lấy Xong Kiếm Ô Đen",
+  Description = "Auto get the Black Umbrella sword",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Yama",
-  Description = "Tự Động Lấy Kiếm Yama",
+  Description = "Auto get Yama",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Holy Torch Tushita",
-  Description = "Tự Động Torch Tushita",
+  Description = "Auto torch Tushita",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Tushita",
-  Description = "Tự Động Lấy Tushita",
+  Description = "Auto get Tushita",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddSection({ "Quest Sword" })
 Tab3:AddToggle({
   Name = "Auto Get Sword Twin Hooks",
-  Description = "Tự Động Lấy Kiếm Twin Hooks",
+  Description = "Auto get Twin Hooks",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Canvander",
-  Description = "Tự Động Lấy Kiếm Canvander",
+  Description = "Auto get Canvander",
   Default = false,
   Callback = function(Value) end,
 })
 Tab3:AddToggle({
   Name = "Auto Get Sword Buddy",
-  Description = "Tự Động Lấy Kiếm Buddy",
+  Description = "Auto get Buddy Sword",
   Default = false,
   Callback = function(Value) end,
 })
@@ -393,7 +393,7 @@ Tab4:AddButton({
 })
 Tab4:AddToggle({
   Name = "Auto Dragon Huntery",
-  Description = "Tự Động Farm Blaze",
+  Description = "Auto farm Blaze",
   Default = false,
   Callback = function(Value) end,
 })
@@ -405,64 +405,64 @@ Tab4:AddButton({
 Tab4:AddParagraph({ Title = "Check Prehistoric Island", Content = "Loading..." })
 Tab4:AddToggle({
   Name = "Auto Find Prehistoric",
-  Description = "Tự Động Tìm Đảo Thời Tiền Sử ( Đảo Núi Lửa )",
+  Description = "Auto find Prehistoric Island (Volcano Island)",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddToggle({
   Name = "Auto Tween Prehistoric Island",
-  Description = "Tự Động Bay Vào Đảo Núi Lửa Volcano",
+  Description = "Auto fly to Volcano Island",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddToggle({
   Name = "Auto Defend Prehistoric",
-  Description = "Xoá Lava",
+  Description = "Remove Lava",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddSection({ "Auto Skill" })
 Tab4:AddToggle({
   Name = "Auto Use Melee",
-  Description = "Dùng Melee Để Phá Lava",
+  Description = "Use Melee to break Lava",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddToggle({
   Name = "Auto Use Sword",
-  Description = "Dùng Sword Để Phá Lava",
+  Description = "Use Sword to break Lava",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddToggle({
   Name = "Auto Use Gun",
-  Description = "Dùng Gun Để Phá Lava",
+  Description = "Use Gun to break Lava",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddSection({ "Auto Kill Golem" })
 Tab4:AddToggle({
   Name = "Auto Kill Golem",
-  Description = "Tự Động Kill Golem",
+  Description = "Auto kill Golem",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddToggle({
   Name = "Auto Kill Aura Golem",
-  Description = "Tự Động Kill Aura Golem",
+  Description = "Auto kill Golem (Kill Aura)",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddSection({ "Auto Collect Bone,Egg" })
 Tab4:AddToggle({
   Name = "Auto Collect Bone",
-  Description = "Tự Động Nhặt Sương",
+  Description = "Auto collect Dino Bones",
   Default = false,
   Callback = function(Value) end,
 })
 Tab4:AddToggle({
   Name = "Auto Collect Egg",
-  Description = "Tự Động Nhặt Trứng",
+  Description = "Auto collect Eggs",
   Default = false,
   Callback = function(Value) end,
 })
@@ -473,7 +473,7 @@ Tab5:AddSection({ "Kitsune Island" })
 Tab5:AddParagraph({ Title = "Check Kitsune Island", Content = "Loading..." })
 Tab5:AddToggle({
   Name = "Auto Tween Kitsune island",
-  Description = "Bay Vô Đảo Kitsune",
+  Description = "Fly to Kitsune Island",
   Default = false,
   Callback = function(Value) end,
 })
@@ -484,38 +484,38 @@ Tab5:AddToggle({
 })
 Tab5:AddToggle({
   Name = "Auto Azuer Ember",
-  Description = "Tự Động Nhặt Linh Hồn Xanh",
+  Description = "Auto collect Blue Spirits",
   Default = false,
   Callback = function(Value) end,
 })
 Tab5:AddSection({ "Sea Events" })
 Tab5:AddToggle({
   Name = "Auto Drive Boats",
-  Description = "Tự Động Lái Thuyền",
+  Description = "Auto drive boat",
   Default = false,
   Callback = function(Value) end,
 })
 Tab5:AddToggle({
   Name = "Auto Kill Terror Shank",
-  Description = "Tự Đánh Terror Shank",
+  Description = "Auto fight Terror Shark",
   Default = false,
   Callback = function(Value) end,
 })
 Tab5:AddToggle({
   Name = "Auto Kill Shark",
-  Description = "Tự Động Đánh Shark",
+  Description = "Auto fight Shark",
   Default = false,
   Callback = function(Value) end,
 })
 Tab5:AddToggle({
   Name = "Auto Kill Piranha",
-  Description = "Tự Động Đánh Piranha",
+  Description = "Auto fight Piranha",
   Default = false,
   Callback = function(Value) end,
 })
 Tab5:AddToggle({
   Name = "Auto Kill Fish Crew Member",
-  Description = "Tự Động Thành viên phi hành đoàn Auto Kill Fish",
+  Description = "Auto kill Fish Crew Members",
   Default = false,
   Callback = function(Value) end,
 })
@@ -523,25 +523,25 @@ Tab5:AddSection({ "Mirage Island" })
 Tab5:AddParagraph({ Title = "Check Mirage Island", Content = "Loading..." })
 Tab5:AddToggle({
   Name = "Tween Mirage Island",
-  Description = "Tự Động Bay Tới Đảo Bí Ẩn",
+  Description = "Auto fly to Mirage Island",
   Default = false,
   Callback = function(Value) end,
 })
 Tab5:AddToggle({
   Name = "Esp Mirage Island",
-  Description = "Định Vị Đảo Bí Ẩn",
+  Description = "Locate Mirage Island",
   Default = false,
   Callback = function(Value) end,
 })
 Tab5:AddToggle({
   Name = "Look Moon + Auto V3",
-  Description = "Tự Động Nhìn Trăng Và Bật Tộc V3",
+  Description = "Auto look at the moon and activate Race V3",
   Default = false,
   Callback = function(Value) end,
 })
 Tab5:AddToggle({
   Name = "Auto Tween To Gear",
-  Description = "Tự Động Bay Đến Gear",
+  Description = "Auto fly to Gear",
   Default = false,
   Callback = function(Value) end,
 })
@@ -576,38 +576,38 @@ Tab6:AddButton({
 })
 Tab6:AddToggle({
   Name = "Auto Trial Human Ghost",
-  Description = "Tự Động Trial",
+  Description = "Auto Trial",
   Default = false,
   Callback = function(Value) end,
 })
 Tab6:AddToggle({
   Name = "Auto Trailer All Race",
-  Description = "Tự Động Trailer All Race",
+  Description = "Auto Trial all races",
   Default = false,
   Callback = function(Value) end,
 })
 Tab6:AddToggle({
   Name = "Auto Kill Player Trailer V4",
-  Description = "Đánh Người Chơi Trong Trial",
+  Description = "Attack players in Trial",
   Default = false,
   Callback = function(Value) end,
 })
 Tab6:AddSection({ "Auto Skill" })
 Tab6:AddToggle({
   Name = "Auto Skill Z",
-  Description = "Tự Động Dùng Skill Z Để Đánh",
+  Description = "Auto use Skill Z to attack",
   Default = false,
   Callback = function(Value) end,
 })
 Tab6:AddToggle({
   Name = "Auto Skill X",
-  Description = "Tự Động Dùng Skill X Để Đánh",
+  Description = "Auto use Skill X to attack",
   Default = false,
   Callback = function(Value) end,
 })
 Tab6:AddToggle({
   Name = "Auto Skill C",
-  Description = "Tự Động Dùng Skill C Để Đánh",
+  Description = "Auto use Skill C to attack",
   Default = false,
   Callback = function(Value) end,
 })
@@ -623,32 +623,32 @@ Tab7:AddDropdown({
 })
 Tab7:AddToggle({
   Name = "Auto Buy Chip",
-  Description = "Tự Động Mua Chip Raid",
+  Description = "Auto buy Raid Chip",
   Default = false,
   Callback = function(Value) end,
 })
 Tab7:AddToggle({
   Name = "Auto Start Raid",
-  Description = "Bắt Đầu Raid",
+  Description = "Start Raid",
   Default = false,
   Callback = function(Value) end,
 })
 Tab7:AddToggle({
   Name = "Auto Farm Raid Next Island",
-  Description = "Đánh Quái Và Đi Chuyển Đảo",
+  Description = "Attack mobs and move between islands",
   Default = false,
   Callback = function(Value) end,
 })
 Tab7:AddToggle({
   Name = "Auto Get Fruit Low Beli",
-  Description = "Tự Động Lấy Trái Ít Beli",
+  Description = "Auto get the cheapest fruit (lowest Beli)",
   Default = false,
   Callback = function(Value) end,
 })
 Tab7:AddSection({ "Raid Law Sea 2" })
 Tab7:AddButton({
   Name = "Auto Buy Chip Law",
-  Description = "Tự Động Mua Chip Law Raid",
+  Description = "Auto buy Law Raid Chip",
   Callback = function() end,
 })
 Tab7:AddButton({
@@ -657,7 +657,7 @@ Tab7:AddButton({
 })
 Tab7:AddToggle({
   Name = "Auto Farm Law Raid",
-  Description = "Đánh Boss Law Raid",
+  Description = "Fight Law Raid boss",
   Default = false,
   Callback = function(Value) end,
 })
@@ -667,94 +667,94 @@ local Tab8 = Window:MakeTab({ "Fruits | Check Stock" })
 Tab8:AddSection({ "Fruits" })
 Tab8:AddToggle({
   Name = "Auto Random Fruits",
-  Description = "Tự Động Random Trái Ác Quỷ",
+  Description = "Auto random Devil Fruit",
   Default = false,
   Callback = function(Value) end,
 })
 Tab8:AddToggle({
   Name = "Auto Store Fruits",
-  Description = "Tự Động Lưu Trái Ác Quỷ Vào Kho Đồ",
+  Description = "Auto store Devil Fruit in inventory",
   Default = false,
   Callback = function(Value) end,
 })
 Tab8:AddToggle({
   Name = "Teleport To Fruit Spawn",
-  Description = "Tự Động Nhặt Trái Ác Quỷ Nếu Xuất Hiện Trong Sever",
+  Description = "Auto collect Devil Fruits that spawn in the server",
   Default = false,
   Callback = function(Value) end,
 })
 Tab8:AddToggle({
   Name = "Auto Teleport Fruits",
-  Description = "Tự Động Teleport Đến Trái Ác Quỷ",
+  Description = "Auto teleport to Devil Fruit",
   Default = false,
   Callback = function(Value) end,
 })
 Tab8:AddSection({ "Check Stock Fruits" })
-Tab8:AddParagraph({ Title = "Stock Trái Cây", Content = "Đang tải dữ liệu..." })
+Tab8:AddParagraph({ Title = "Fruit Stock", Content = "Loading data..." })
 
 -- ===== TAB: Teleport =====
 local Tab9 = Window:MakeTab({ "Teleport" })
-Tab9:AddSection({ "Teleport Island | Di Chuyển Đến Đảo" })
+Tab9:AddSection({ "Teleport Island" })
 Tab9:AddDropdown({
   Name = "Select Island",
-  Description = "Chọn đảo để teleport",
+  Description = "Select an island to teleport to",
   Options = {},
   Default = nil,
   Callback = function(Value) end,
 })
 Tab9:AddToggle({
   Name = "Auto Tween To Island",
-  Description = "Tự động di chuyển tới đảo đã chọn",
+  Description = "Automatically travel to the selected island",
   Default = false,
   Callback = function(Value) end,
 })
-Tab9:AddSection({ "Teleport Sea | Di Chuyển Sea 1,2,3" })
+Tab9:AddSection({ "Teleport Sea" })
 Tab9:AddButton({
   Name = "Sea 1",
-  Description = "Biển 1",
+  Description = "Sea 1",
   Callback = function() end,
 })
 Tab9:AddButton({
   Name = "Sea 2",
-  Description = "Biển 2",
+  Description = "Sea 2",
   Callback = function() end,
 })
 Tab9:AddButton({
   Name = "Sea 3",
-  Description = "Biển 3",
+  Description = "Sea 3",
   Callback = function() end,
 })
 
 -- ===== TAB: PvP,Player =====
 local Tab10 = Window:MakeTab({ "PvP,Player" })
-Tab10:AddSection({ "Teleport Player | Di Chuyển Đến Player" })
+Tab10:AddSection({ "Teleport Player" })
 Tab10:AddButton({
   Name = "Get Quest Elite Players",
-  Description = "Nhận Nhiệm Vụ Người Chơi",
+  Description = "Accept player quest",
   Callback = function() end,
 })
 Tab10:AddToggle({
   Name = "Auto Kill Player Quest",
-  Description = "Bay Đến Người Chơi Được Nhận Nhiệm Vụ",
+  Description = "Fly to the targeted player",
   Default = false,
   Callback = function(Value) end,
 })
 Tab10:AddToggle({
   Name = "Auto Safe Mode",
-  Description = "Tự Động An Toàn Di Chuyển Lên Trời An Toàn",
+  Description = "Auto safe mode: move to a safe spot in the sky",
   Default = false,
   Callback = function(Value) end,
 })
 Tab10:AddSection({ "Buff" })
 Tab10:AddSlider({
-  Name = "Speed Chạy by Dum hub",
+  Name = "Walk Speed",
   Min = 26,
   Max = 300,
   Default = 26,
   Callback = function(Value) end,
 })
 Tab10:AddSlider({
-  Name = "Nhảy Cao by Dum hub",
+  Name = "High Jump",
   Min = 50,
   Max = 500,
   Default = 50,
@@ -762,11 +762,11 @@ Tab10:AddSlider({
 })
 Tab10:AddToggle({
   Name = "Delete Lava",
-  Description = "Xoá Lava Tránh Bị Mấy Thằng Kid Lỏ Dìm Lava :))",
+  Description = "Remove lava to avoid being trapped in lava",
   Default = false,
   Callback = function(Value) end,
 })
-Tab10:AddSection({ "Esp | Định Vị..." })
+Tab10:AddSection({ "ESP" })
 Tab10:AddToggle({
   Name = "Esp Players",
   Default = false,
@@ -985,11 +985,11 @@ Tab11:AddButton({
 })
 Tab11:AddSection({ "Reset Stats , Random Race" })
 Tab11:AddButton({
-  Name = "Đổi Tộc Ghoul",
+  Name = "Change Race to Ghoul",
   Callback = function() end,
 })
 Tab11:AddButton({
-  Name = "Đổi Tộc Cyborg",
+  Name = "Change Race to Cyborg",
   Callback = function() end,
 })
 Tab11:AddButton({
@@ -1007,13 +1007,13 @@ Tab12:AddSection({ "Settings Farming" })
 Tab12:AddParagraph({ Title = "Unban Fast Attack - M1 Fruit", Content = "On: ✅" })
 Tab12:AddToggle({
   Name = "Bring Mod",
-  Description = "Tự Động Gom Quái",
+  Description = "Auto gather mobs",
   Default = false,
   Callback = function(Value) end,
 })
 Tab12:AddToggle({
   Name = "Set Home Point",
-  Description = "Lưu Điểm Hồi Sinh",
+  Description = "Save respawn point",
   Default = false,
   Callback = function(Value) end,
 })
@@ -1024,13 +1024,13 @@ Tab12:AddToggle({
 })
 Tab12:AddToggle({
   Name = "Auto Active Race V3",
-  Description = "Tự Động Bật Tộc V3",
+  Description = "Auto activate Race V3",
   Default = false,
   Callback = function(Value) end,
 })
 Tab12:AddToggle({
   Name = "Auto Active Race V4",
-  Description = "Tự Động Bật Tộc V4",
+  Description = "Auto activate Race V4",
   Default = false,
   Callback = function(Value) end,
 })
@@ -1057,31 +1057,31 @@ Tab12:AddToggle({
 Tab12:AddSection({ "Auto Increase Skill Points" })
 Tab12:AddToggle({
   Name = "Melee",
-  Description = "Tự Động Nâng Điểm Melee",
+  Description = "Auto upgrade Melee stat",
   Default = false,
   Callback = function(Value) end,
 })
 Tab12:AddToggle({
   Name = "Defense",
-  Description = "Tự Động Nâng Điểm Năng Lượng",
+  Description = "Auto upgrade Energy stat",
   Default = false,
   Callback = function(Value) end,
 })
 Tab12:AddToggle({
   Name = "Sword",
-  Description = "Tự Động Nâng Điểm Kiếm",
+  Description = "Auto upgrade Sword stat",
   Default = false,
   Callback = function(Value) end,
 })
 Tab12:AddToggle({
   Name = "Gun",
-  Description = "Tự Động Nâng Điểm Súng",
+  Description = "Auto upgrade Gun stat",
   Default = false,
   Callback = function(Value) end,
 })
 Tab12:AddToggle({
   Name = "Fruis",
-  Description = "Tự Động Nâng Điểm Trái",
+  Description = "Auto upgrade Blox Fruit stat",
   Default = false,
   Callback = function(Value) end,
 })
@@ -1113,13 +1113,13 @@ Tab12:AddButton({
 })
 Tab12:AddButton({
   Name = "FPS Boost",
-  Description = "Tăng Fps",
+  Description = "Boost FPS",
   Callback = function() end,
 })
 Tab12:AddSection({ "Auto Codes" })
 Tab12:AddButton({
   Name = "Codes",
-  Description = "Tự Động Nhập Hết Code",
+  Description = "Auto redeem all codes",
   Callback = function() end,
 })
 Tab12:AddSection({ "Sever Hop" })
