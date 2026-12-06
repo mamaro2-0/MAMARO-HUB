@@ -8,7 +8,7 @@
 	Toggle key: Right Ctrl (o i-tap ang floating logo button sa mobile).
 ]]
 
-local LOGO_URL = "https://raw.githubusercontent.com/USERNAME/REPO/main/mamaro_logo.png"
+local LOGO_URL = "https://raw.githubusercontent.com/mamaro2-0/MAMARO_HUB/main/mamaro_logo.png"
 local LOGO_ID = "rbxassetid://0" -- fallback lang kung hindi ma-download ang logo
 
 local function loadLogo()
