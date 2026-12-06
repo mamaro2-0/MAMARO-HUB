@@ -3,12 +3,29 @@
 	Top scrollable tabs, two-column cards, toggles, dropdowns, buttons.
 	Walang game logic dito. Ilagay ang logic mo sa OnChange(name, value) sa baba.
 
-	LOGO: i-upload ang logo mo sa Roblox (Creator Hub > Decals), tapos ilagay
-	ang asset id sa LOGO sa baba, halimbawa "rbxassetid://1234567890".
+	LOGO: hiwalay na file (mamaro_logo.png) sa GitHub. Palitan ang USERNAME at REPO sa LOGO_URL.
+	Kailangan ng executor na may writefile at getcustomasset.
 	Toggle key: Right Ctrl (o i-tap ang floating logo button sa mobile).
 ]]
 
-local LOGO = "rbxassetid://0" -- <-- palitan ng asset id ng logo mo
+local LOGO_URL = "https://raw.githubusercontent.com/USERNAME/REPO/main/mamaro_logo.png"
+local LOGO_ID = "rbxassetid://0" -- fallback lang kung hindi ma-download ang logo
+
+local function loadLogo()
+	local ok, result = pcall(function()
+		assert(writefile and getcustomasset, "no writefile/getcustomasset")
+		local name = "mamaro_logo.png"
+		writefile(name, game:HttpGet(LOGO_URL))
+		return getcustomasset(name)
+	end)
+	if ok and result then
+		return result
+	end
+	warn("MAMARO HUB: hindi na-load ang logo -", tostring(result))
+	return LOGO_ID
+end
+
+local LOGO = loadLogo()
 
 local Players = game:GetService("Players")
 local UIS = game:GetService("UserInputService")
